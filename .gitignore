@@ -1,0 +1,4 @@
+forward_state.json
+forward_trades.csv
+__pycache__/
+*.pyc
